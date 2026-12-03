@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dracula Fashion Shop — Clothing for men, women and children</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="#top">Dracula<span>Fashion Shop</span></a>
+<a class="l" href="#shop">Shop</a><a class="l" href="#how">How to order</a>
+<a class="l" href="https://www.facebook.com/draculashop001/" target="_blank" rel="noopener">Facebook</a>
+<button class="bagb" id="bagb">Bag (0)</button>
+</div></header>
+<div class="mq" aria-hidden="true"><div><span>Free delivery on every order</span><span>Easy size exchange</span><span>Cash on delivery</span><span>New drop every month</span><span>Free delivery on every order</span><span>Easy size exchange</span><span>Cash on delivery</span><span>New drop every month</span></div></div>
+<main id="top">
+<div class="hero"><svg class="fly" viewBox="0 0 64 32" aria-hidden="true"><path d="M32 10L28 4L24 10Q14 4 2 8Q10 14 12 24Q18 18 24 20L28 28L32 22L36 28L40 20Q46 18 52 24Q54 14 62 8Q50 4 40 10L36 4Z"/></svg><svg class="fly" viewBox="0 0 64 32" aria-hidden="true"><path d="M32 10L28 4L24 10Q14 4 2 8Q10 14 12 24Q18 18 24 20L28 28L32 22L36 28L40 20Q46 18 52 24Q54 14 62 8Q50 4 40 10L36 4Z"/></svg><svg class="fly" viewBox="0 0 64 32" aria-hidden="true"><path d="M32 10L28 4L24 10Q14 4 2 8Q10 14 12 24Q18 18 24 20L28 28L32 22L36 28L40 20Q46 18 52 24Q54 14 62 8Q50 4 40 10L36 4Z"/></svg><div class="wrap">
+<img src="assets/hero.jpg" alt="Dracula Fashion Shop logo">
+<div>
+<h1>Bold, dark style for <b>everyone</b> in the family.</h1>
+<p>Shop men’s, women’s and children’s clothing. Pick your size, add to bag and check out in under a minute.</p>
+<a class="btn p" href="#shop">Shop now</a><a class="btn" href="https://www.facebook.com/draculashop001/" target="_blank" rel="noopener">Message us on Facebook</a>
+</div></div>
+<div class="wrap"><div class="tiles" id="tiles"></div>
+<div class="trust">
+<div><b>Free delivery</b><span>On every order.</span></div>
+<div><b>Easy exchange</b><span>Wrong size? We swap it.</span></div>
+<div><b>Cash on delivery</b><span>Pay when it arrives.</span></div>
+<div><b>All ages</b><span>Baby to adult sizes.</span></div>
+</div></div></div>
+<section id="shop"><div class="wrap">
+<div class="head"><div><h2>Shop the collection</h2><p>Tap Back on any piece to see the other side.</p></div>
+<div class="tabs" id="tabs" role="group" aria-label="Filter by category"></div></div>
+<div class="grid" id="grid"></div>
+</div></section>
+<section class="how" id="how"><div class="wrap"><div class="head"><h2>How to order</h2></div>
+<div class="steps">
+<div><h3>1. Choose</h3><p>Pick a piece, select your size and tap Add to bag.</p></div>
+<div><h3>2. Check out</h3><p>Open your bag, enter your name, phone and address, and pick a payment method.</p></div>
+<div><h3>3. Receive</h3><p>We confirm by phone, then deliver to your door.</p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div><b style="color:var(--fg)">Dracula Fashion Shop</b><br>Demo site. Products, prices and checkout are placeholders.</div>
+<div>Follow us: <a href="https://www.facebook.com/draculashop001/" target="_blank" rel="noopener">facebook.com/draculashop001</a><br>© 2026 Dracula Fashion Shop</div>
+</div></footer>
+<div id="ov"></div>
+<aside id="dr" aria-label="Shopping bag">
+<div class="dh"><h2 id="dt">Your bag</h2><button class="x" id="cl" aria-label="Close bag">×</button></div>
+<div class="pane on" id="p1"></div>
+<form class="pane" id="p2">
+<button type="button" class="lnk" id="bk">‹ Back to bag</button>
+<label>Full name<input name="n" required autocomplete="name"></label>
+<label>Phone number<input name="p" type="tel" required autocomplete="tel"></label>
+<label>Delivery address<textarea name="a" rows="3" required autocomplete="street-address"></textarea></label>
+<div class="pay" role="radiogroup" aria-label="Payment method">
+<label><input type="radio" name="m" value="Cash on delivery" checked> Cash on delivery</label>
+<label><input type="radio" name="m" value="bKash"> bKash</label>
+<label><input type="radio" name="m" value="Nagad"> Nagad</label></div>
+<div class="tot"><span>Total</span><b class="sum"></b></div>
+<button class="big" type="submit">Place order</button>
+</form>
+<div class="pane" id="p3"></div>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
